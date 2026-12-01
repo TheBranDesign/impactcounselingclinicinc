@@ -14,7 +14,7 @@ export function Footer({ onSelectService }: FooterProps) {
   };
 
   return (
-    <footer className="bg-[#152C2B] text-[#DCE8E2] border-t border-white/10 pb-20 lg:pb-0">
+    <footer className="bg-[#142D3B] text-[#B9DAD4] border-t border-white/10 pb-20 lg:pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Column */}
@@ -24,7 +24,7 @@ export function Footer({ onSelectService }: FooterProps) {
               alt="Impact Counseling Clinic"
               className="h-14 w-auto object-contain"
             />
-            <p className="text-sm leading-relaxed text-[#CFE2D9] max-w-sm">
+            <p className="text-sm leading-relaxed text-[#B9DAD4]/90 max-w-sm">
               Impact Counseling Clinic is a space where compassion meets
               expertise, guiding individuals and families toward personal growth
               and lasting positive change in Glenwood and Dierks, Arkansas.
@@ -37,14 +37,14 @@ export function Footer({ onSelectService }: FooterProps) {
                 className="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-xs font-medium text-white hover:bg-white/10 transition-colors"
               >
                 <span>Follow on Facebook</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#D69A78]" />
               </a>
             </div>
           </div>
 
           {/* Navigation Column */}
           <div className="lg:col-span-2 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-white">
               Navigation
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -101,7 +101,7 @@ export function Footer({ onSelectService }: FooterProps) {
 
           {/* Services Column */}
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-white">
               Our Services
             </h3>
             <ul className="space-y-2 text-sm">
@@ -124,12 +124,12 @@ export function Footer({ onSelectService }: FooterProps) {
 
           {/* Contact Column */}
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-white">
               Contact Details
             </h3>
             <ul className="space-y-3.5 text-sm">
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#9CC0B3] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#D69A78] shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-medium text-white">
                     Glenwood Office (Main)
@@ -138,7 +138,7 @@ export function Footer({ onSelectService }: FooterProps) {
                 </div>
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#9CC0B3] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#D69A78] shrink-0 mt-0.5" />
                 <div>
                   <span className="block font-medium text-white">
                     Dierks Office (By Appointment Only)
@@ -147,7 +147,7 @@ export function Footer({ onSelectService }: FooterProps) {
                 </div>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#9CC0B3] shrink-0" />
+                <Phone className="w-4 h-4 text-[#D69A78] shrink-0" />
                 <a
                   href={CLINIC_INFO.phoneHref}
                   className="hover:text-white transition-colors"
@@ -156,7 +156,7 @@ export function Footer({ onSelectService }: FooterProps) {
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#9CC0B3] shrink-0" />
+                <Mail className="w-4 h-4 text-[#D69A78] shrink-0" />
                 <a
                   href={CLINIC_INFO.emailHref}
                   className="hover:text-white transition-colors text-[13px] break-words"
@@ -169,7 +169,7 @@ export function Footer({ onSelectService }: FooterProps) {
         </div>
 
         {/* Bottom Legal Bar */}
-        <div className="mt-12 pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#9CC0B3]">
+        <div className="mt-12 pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B9DAD4]/80">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-2">
             <span>
               &copy; {new Date().getFullYear()} Impact Counseling Clinic. All
@@ -185,7 +185,7 @@ export function Footer({ onSelectService }: FooterProps) {
               Privacy Policy
             </a>
           </div>
-          <p className="text-[11px] text-[#9CC0B3]/80">
+          <p className="text-[11px] text-[#B9DAD4]/65">
             Redesign concept prepared by The Brand Design
           </p>
         </div>

@@ -1,33 +1,29 @@
 @import "tailwindcss";
 
 @theme {
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
   --font-display: "DM Sans", system-ui, -apple-system, sans-serif;
   --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
-  --font-serif: "Cormorant Garamond", Georgia, serif;
 
-  --color-forest-900: #152C2B;
-  --color-forest-800: #1D3B3A;
-  --color-forest-700: #284F4D;
-  --color-sage-600: #4A6D62;
-  --color-sage-500: #5E8276;
-  --color-sage-200: #D7E3DC;
-  --color-sage-100: #EBF2EE;
-  --color-ivory: #FAF7F2;
-  --color-cream: #F3EDE2;
-  --color-sand: #E5DDD0;
-  --color-charcoal: #1F2928;
-  --color-slate-body: #4A5755;
+  --color-navy: #142D3B;
+  --color-teal: #246B70;
+  --color-aqua: #B9DAD4;
+  --color-ivory: #F4EFE7;
+  --color-terracotta: #D69A78;
+  --color-charcoal: #25343A;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 6.5rem;
     overflow-x: clip;
   }
 
   body {
     overflow-x: clip;
+    background-color: #F4EFE7;
+    color: #25343A;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -36,25 +32,26 @@
   }
 }
 
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+/* Subtle animated gradient orb */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  50% {
+    transform: translate3d(12px, -16px, 0) scale(1.04);
   }
 }
 
-.animate-fade-up {
-  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+.animate-float-slow {
+  animation: floatSlow 9s ease-in-out infinite;
 }
 
-.animate-fade-up-delay-1 {
-  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
-}
-
-.animate-fade-up-delay-2 {
-  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow {
+    animation: none;
+  }
 }
